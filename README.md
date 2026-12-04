@@ -1,5 +1,7 @@
 # Ranger MCP server
 
+[![mcptry](https://mcptry.com/badge/io.github.alexvesely18-dot/ranger)](https://mcptry.com/servers/io.github.alexvesely18-dot/ranger)
+
 Ranger's MCP server lets an AI assistant answer trip questions about US public land with live data: which campgrounds are near a place and whether they can be reserved, which trails are worth hiking nearby, and whether fire, smoke, river levels, weather, closures or air quality affect a spot right now. It is a hosted server run by [Ranger](https://www.try-ranger.com). There is nothing to install, and every tool is read-only.
 
 This repository holds the server's registry metadata (`server.json`) and this README. The server's code is not here.
