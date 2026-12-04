@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.alexvesely18-dot/ranger",
+  "title": "Ranger",
+  "description": "Live US campground availability, wildfire and river conditions, and trails on public land.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.try-ranger.com",
+  "icons": [
+    {
+      "src": "https://www.try-ranger.com/static/icons/ranger-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/alexvesely18-dot/ranger-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.try-ranger.com/mcp"
+    }
+  ]
+}
